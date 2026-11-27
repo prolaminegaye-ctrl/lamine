@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plan marketing — Mon Pass'BAC</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#FF5D2E;--n:#17133C;--c:#FFFAF1;--m:#655F78;--line:#E9E2D3;--ok:#1E9E6A;--warn:#D98200;--bad:#D63A2F}
+*{box-sizing:border-box;margin:0}
+body{background:var(--c);color:var(--n);font:16px/1.6 Inter,system-ui,sans-serif;padding:0 16px 80px}
+.w{max-width:920px;margin:0 auto}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.025em;line-height:1.1}
+header{padding:64px 0 36px}
+.eyebrow{font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--o)}
+h1{font-size:clamp(38px,7vw,64px);margin:12px 0 18px}
+.lead{font-size:19px;color:var(--m);max-width:660px}
+h2{font-size:clamp(28px,4.5vw,38px);margin:64px 0 8px}
+h2+p{color:var(--m);margin-bottom:24px;max-width:680px}
+h3{font-size:20px;margin-bottom:6px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 24px;margin-bottom:14px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.kpi b{font:700 40px 'Space Grotesk';color:var(--o);display:block;line-height:1}
+.kpi span{color:var(--m);font-size:14px}
+.row{display:grid;grid-template-columns:92px 1fr;gap:6px 18px;padding:16px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;color:#fff;align-self:start;justify-self:start}
+.h{background:var(--bad)}.m{background:var(--warn)}.l{background:var(--ok)}
+.row p{color:var(--m);font-size:15px}.row strong{display:block}
+pre{background:var(--n);color:#F4EFE6;border-radius:14px;padding:16px 18px;overflow:auto;font:13px/1.55 ui-monospace,Menlo,monospace;margin-top:10px}
+.wk{border-left:4px solid var(--o);padding-left:18px;margin:26px 0 8px}
+.wk small{color:var(--o);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.post{display:grid;grid-template-columns:70px 1fr;gap:4px 18px;padding:16px 0;border-top:1px solid var(--line)}
+.post .d{font:700 18px 'Space Grotesk';color:var(--o)}
+.post em{font-style:normal;font-weight:600}
+.post q{display:block;margin-top:6px;color:var(--n);quotes:none;font-weight:500}
+.post p{color:var(--m);font-size:14.5px;margin-top:4px}
+ul{padding-left:20px;color:var(--m)}li{margin:4px 0}
+.note{background:#FFF0D8;border-radius:16px;padding:16px 20px;color:#6B4300;font-size:15px;margin-top:14px}
+@media(max-width:560px){.row,.post{grid-template-columns:1fr}}
+</style></head><body><div class="w">
+
+<header>
+ <span class="eyebrow">Mon Pass'BAC · Plan marketing digital</span>
+ <h1>Être trouvé, être partagé, être choisi.</h1>
+ <p class="lead">Audit SEO de monpassbac.online et calendrier éditorial de 4 semaines. Établi le 27 novembre 2026 à partir de la page d'accueil publique et des fichiers robots.txt et sitemap.</p>
+</header>
+
+<section class="grid">
+ <div class="card kpi"><b>1</b><span>seule page publique repérée : tous les boutons mènent à la connexion</span></div>
+ <div class="card kpi"><b>0</b><span>image de partage (og:image) : vos liens s'affichent sans visuel</span></div>
+ <div class="card kpi"><b>404</b><span>sitemap.xml introuvable</span></div>
+</section>
+
+<h2>1. Audit SEO</h2>
+<p>Les bases sont saines. Le vrai frein est structurel : Google n'a presque rien à indexer en dehors de l'accueil.</p>
+<div class="card">
+ <div class="row"><span class="tag h">Critique</span><div><strong>Une seule page publique repérée</strong><p>Je n'ai trouvé aucune autre page publique que l'accueil (à confirmer de votre côté). Les liens « Voir les sujets », « Démarrer une révision » et « Obtenir le badge » pointent tous vers /auth. Aucun contenu ne peut se positionner sur « fiche de révision philo », « sujets de BAC corrigés », etc. Il faut des pages publiques par matière, par chapitre et par sujet, même partielles, avec un aperçu gratuit.</p></div></div>
+ <div class="row"><span class="tag h">Critique</span><div><strong>Mentions légales et confidentialité absentes de la page</strong><p>Le pied de page ne contient aucun lien légal. Le public est constitué de lycéens, souvent mineurs. C'est un point de conformité (RGPD, consentement) et de confiance, avant d'être un point SEO.</p></div></div>
+ <div class="row"><span class="tag m">Important</span><div><strong>Pas de sitemap.xml</strong><p>/sitemap.xml renvoie une 404 et robots.txt n'indique aucun sitemap. À créer, puis à déclarer dans la Search Console.</p></div></div>
+ <div class="row"><span class="tag m">Important</span><div><strong>Aucune image de partage</strong><p>La balise twitter:card est en « summary_large_image » mais il n'y a ni og:image ni og:url. Chaque lien partagé sur WhatsApp, Instagram ou LinkedIn apparaît nu. Vous pouvez utiliser le visuel n°1 de la série.</p></div></div>
+ <div class="row"><span class="tag m">Important</span><div><strong>Pas de balise canonical, pas de données structurées</strong><p>Rien n'indique l'URL de référence ni la nature de l'organisation. Le JSON-LD aide les résultats enrichis et la compréhension de la marque.</p></div></div>
+ <div class="row"><span class="tag l">Correct</span><div><strong>Fondations en place</strong><p>Page rendue côté serveur (le contenu est dans le HTML), langue fr, un seul H1 clair, title et description rédigés, robots.txt ouvert, manifest et icônes, site pensé pour le mobile.</p></div></div>
+ <div class="row"><span class="tag l">Mineur</span><div><strong>Title un peu court en mots-clés</strong><p>« Révise, entraîne-toi et réussis ton BAC » est bon. On peut y ajouter « fiches, QCM, sujets » pour viser les requêtes précises.</p></div></div>
+</div>
+
+<h3 style="margin-top:28px">Correctifs rapides à coller dans le site</h3>
+<p style="color:var(--m);margin-bottom:6px">Le code du site n'est pas dans ce dépôt, ces extraits sont donc à appliquer là où il est édité.</p>
+<pre>&lt;link rel="canonical" href="https://monpassbac.online/"&gt;
+&lt;meta property="og:url" content="https://monpassbac.online/"&gt;
+&lt;meta property="og:image" content="https://monpassbac.online/og-image.png"&gt;  &lt;!-- 1200×630 --&gt;
+&lt;script type="application/ld+json"&gt;
+{"@context":"https://schema.org","@type":"EducationalOrganization",
+ "name":"Mon Pass'BAC","url":"https://monpassbac.online/",
+ "description":"Révisions guidées, sujets de BAC, flashcards, QCM et module IA responsable.",
+ "audience":{"@type":"EducationalAudience","educationalRole":"student"},
+ "inLanguage":"fr"}
+&lt;/script&gt;</pre>
+<pre># robots.txt : ajouter en dernière ligne
+Sitemap: https://monpassbac.online/sitemap.xml</pre>
+
+<h2>2. Stratégie de contenu</h2>
+<p>Trois piliers, un par promesse du site. Les mots-clés ci-dessous sont des hypothèses de travail : leurs volumes restent à vérifier dans Semrush ou la Search Console avant de produire en masse.</p>
+<div class="grid">
+ <div class="card"><h3>Réviser</h3><ul><li>fiche de révision + matière + chapitre</li><li>flashcards bac</li><li>QCM bac + matière</li></ul></div>
+ <div class="card"><h3>S'entraîner</h3><ul><li>sujets du bac + matière</li><li>annales corrigées</li><li>comment réussir l'épreuve de…</li></ul></div>
+ <div class="card"><h3>Se projeter</h3><ul><li>utiliser l'IA pour réviser</li><li>test d'orientation RIASEC</li><li>quelle formation après le bac</li></ul></div>
+</div>
+<div class="note"><strong>Priorité n°1 :</strong> publier 8 pages « matière » (une par programme) avec un aperçu gratuit, puis 2 à 3 articles par mois. Chaque réseau social renvoie ensuite vers une de ces pages, et non vers la page de connexion.</div>
+
+<h2>3. Calendrier éditorial, 4 semaines</h2>
+<p>Trois publications par semaine (lundi, mercredi, vendredi) sur Instagram, TikTok et LinkedIn (version sobre). Les accroches sont conçues pour la première seconde. Aucun témoignage n'est inventé : la semaine 4 sert à en collecter de vrais.</p>
+
+<div class="wk"><small>Semaine 1</small><h3>Poser la promesse</h3></div>
+<div class="card">
+ <div class="post"><span class="d">Lun</span><div><em>Carrousel · série de 6 visuels déjà prête</em><q>« Révise mieux. Entraîne-toi vraiment. Arrive prêt au BAC. »</q><p>Légende : une phrase d'accroche, les 4 étapes, lien en bio. CTA : « Crée ton espace gratuit » (à ne dire que si l'accès initial est bien gratuit).</p></div></div>
+ <div class="post"><span class="d">Mer</span><div><em>Reel 20 s · « 1 chapitre en 4 étapes »</em><q>« Tu relis ton cours trois fois et tu retiens rien ? Fais ça à la place. »</q><p>Écran de l'appli : synthèse, mémo, flashcards, QCM. Texte à l'écran à chaque étape.</p></div></div>
+ <div class="post"><span class="d">Ven</span><div><em>Stories · sondage</em><q>« Tu révises comment : relire, résumer, ou te tester ? »</q><p>Sert de test d'audience et amorce la semaine 2.</p></div></div>
+</div>
+
+<div class="wk"><small>Semaine 2</small><h3>Éduquer sur la méthode</h3></div>
+<div class="card">
+ <div class="post"><span class="d">Lun</span><div><em>Carrousel · « Relire ne suffit pas »</em><q>« Pourquoi te tester bat la relecture. »</q><p>Appuyez-vous sur la mémorisation active et la répétition espacée, des principes bien établis en sciences de l'apprentissage. Citez une source sérieuse en dernière slide.</p></div></div>
+ <div class="post"><span class="d">Mer</span><div><em>Reel · « Le piège du QCM »</em><q>« Cette erreur te coûte des points, et tu la fais sans le savoir. »</q><p>Exemple de question piège, correction, renvoi vers les QCM.</p></div></div>
+ <div class="post"><span class="d">Ven</span><div><em>Carrousel · « 5 réflexes pour réviser avec l'IA »</em><q>« Vérifier. Citer. Protéger tes données. Garder ton esprit critique. »</q><p>Teaser du module de 30 minutes et de son badge final. C'est votre angle le plus différenciant.</p></div></div>
+</div>
+
+<div class="wk"><small>Semaine 3</small><h3>Sujets du BAC et orientation</h3></div>
+<div class="card">
+ <div class="post"><span class="d">Lun</span><div><em>Reel · « Lire un sujet en 2 minutes »</em><q>« Avant d'écrire une ligne, fais ça. »</q><p>Méthode générale de lecture d'un sujet : consigne, mots-clés, plan. Renvoie vers la page Sujets.</p></div></div>
+ <div class="post"><span class="d">Mer</span><div><em>Carrousel · « Quel est ton profil RIASEC ? »</em><q>« 6 profils, des centaines de métiers possibles. »</q><p>Présentez les 6 dimensions et invitez à découvrir son profil. Réutilisez la slide n°6 de la série.</p></div></div>
+ <div class="post"><span class="d">Ven</span><div><em>Stories · quiz</em><q>« Réaliste, Social ou Artistique ? Dis-nous en réponse. »</q><p>Engagement et collecte de profils d'audience, sans demander de données personnelles.</p></div></div>
+</div>
+
+<div class="wk"><small>Semaine 4</small><h3>Communauté et conversion</h3></div>
+<div class="card">
+ <div class="post"><span class="d">Lun</span><div><em>Post · appel à témoignages</em><q>« Tu as testé Pass'BAC ? Raconte-nous en une phrase. »</q><p>Récoltez de vrais retours avec accord écrit. Pour tout mineur, obtenez l'autorisation d'un représentant légal avant publication.</p></div></div>
+ <div class="post"><span class="d">Mer</span><div><em>Carrousel · « Ton plan de révision sur 30 jours »</em><q>« Un chapitre par jour, quatre étapes, zéro dispersion. »</q><p>Contenu très partageable (capture d'écran). Ajoutez un lien vers une page publique.</p></div></div>
+ <div class="post"><span class="d">Ven</span><div><em>Reel · résumé du mois + CTA</em><q>« Commence aujourd'hui, pas la veille. »</q><p>Rappel de l'offre, lien en bio, épinglez la série de visuels.</p></div></div>
+</div>
+
+<h2>4. Mesurer</h2>
+<p>Sans statistiques, on pilote à l'aveugle. À mettre en place avant la première publication.</p>
+<div class="card"><ul>
+ <li><strong>Google Search Console</strong> : vérifier le domaine, soumettre le sitemap, suivre impressions et requêtes.</li>
+ <li><strong>Mesure d'audience respectueuse de la vie privée</strong> (Plausible ou Matomo en mode sans cookie) : évite une bannière de consentement.</li>
+ <li><strong>Liens UTM</strong> par réseau et par publication, pour savoir ce qui amène des inscriptions.</li>
+ <li><strong>Trois indicateurs</strong> : visites sur les pages publiques, créations d'espace, élèves actifs au bout de 7 jours.</li>
+</ul></div>
+
+<h2>5. Vigilances</h2>
+<div class="card"><ul>
+ <li><strong>Mineurs</strong> : pas de ciblage publicitaire par centre d'intérêt sur des moins de 18 ans, consentement parental selon l'âge, aucune publication de leurs données ou images sans autorisation.</li>
+ <li><strong>Promesses</strong> : évitez « réussis ton BAC » comme garantie. Les formulations du site (« arrive prêt ») sont plus sûres.</li>
+ <li><strong>Chiffres</strong> : ne citez que ceux que vous pouvez justifier (8 programmes, 243 séquences). Aucun taux de réussite sans source.</li>
+ <li><strong>Dates d'examen et calendrier Parcoursup</strong> : à vérifier sur education.gouv.fr avant de les afficher.</li>
+</ul></div>
+
+<h2>6. Ce que je peux faire ensuite</h2>
+<div class="grid">
+ <div class="card"><h3>Rédiger</h3><p style="color:var(--m)">Les 12 légendes complètes avec hashtags, et les 3 premières pages « matière ».</p></div>
+ <div class="card"><h3>Produire</h3><p style="color:var(--m)">Les visuels des semaines 2 à 4 dans la même charte, et l'image de partage 1200×630.</p></div>
+ <div class="card"><h3>Vérifier</h3><p style="color:var(--m)">Un chiffrage des mots-clés via Semrush, et un audit des pages après vos correctifs.</p></div>
+</div>
+
+</div></body></html>
