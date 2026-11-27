@@ -72,7 +72,7 @@
     sc.appendChild(el("small", "", "+" + xp + " XP"));
     r.appendChild(sc);
     var u = el("div", "unlock");
-    u.innerHTML = '<svg width="40" height="48" viewBox="0 0 120 148" aria-hidden="true"><path d="M34 84 22 140l38-16 38 16-12-56z" fill="#17133C"/><circle cx="60" cy="56" r="46" fill="#FF5D2E"/><circle cx="60" cy="56" r="35" fill="#FFFAF1"/><path d="m44 57 11 11 22-24" fill="none" stroke="#17133C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    u.innerHTML = '<svg width="40" height="48" viewBox="0 0 120 148" aria-hidden="true"><path d="M34 84 22 140l38-16 38 16-12-56z" fill="#17133C"/><circle cx="60" cy="56" r="46" fill="#0E7C4A"/><circle cx="60" cy="56" r="35" fill="#FFFAF1"/><path d="m44 57 11 11 22-24" fill="none" stroke="#17133C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
     var p = el("p", "", ok === Q.length ? "Badge « Sans faute » débloqué" : xp >= GOAL ? "Niveau 2 atteint" : "Encore " + (GOAL - xp) + " XP pour le niveau 2");
     p.appendChild(el("span", "", ok === Q.length ? "Le niveau 2 est atteint. Dans l'espace personnel, ces repères suivent chaque chapitre." : "Un nouvel essai permet de viser le sans-faute."));
     u.appendChild(p); r.appendChild(u);
