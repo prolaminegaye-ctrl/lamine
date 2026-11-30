@@ -32,6 +32,20 @@
     --cf-error: #F44336;
     --cf-orange: #E8A732;
 
+    /* GolléO palette */
+    --go-ink: #12281c;
+    --go-green-900: #153725;
+    --go-green-800: #1b4a32;
+    --go-green-700: #23724a;
+    --go-green-600: #2f8f5b;
+    --go-green-500: #3fa467;
+    --go-green-100: #e7f3ea;
+    --go-green-50: #f3f9f4;
+    --go-gold: #c9964a;
+    --go-gold-soft: #f6ecdc;
+    --go-cream: #fafaf7;
+    --go-line: #e3ebe5;
+
     /* Glass effects */
     --cf-glass-bg: rgba(255, 255, 255, 0.15);
     --cf-glass-border: rgba(255, 255, 255, 0.3);
@@ -63,6 +77,24 @@
   html {
     scroll-behavior: smooth;
     overflow-x: clip;
+    scroll-padding-top: 88px;
+    /* Barre de défilement lisible : plus large, pouce vert contrasté */
+    scrollbar-width: auto;
+    scrollbar-color: var(--go-green-600) #e6eee8;
+  }
+
+  html::-webkit-scrollbar { width: 14px; }
+  html::-webkit-scrollbar-track { background: #e6eee8; border-left: 1px solid #d3e0d7; }
+  html::-webkit-scrollbar-thumb {
+    background: var(--go-green-600);
+    border-radius: 999px;
+    border: 3px solid #e6eee8;
+    min-height: 56px;
+  }
+  html::-webkit-scrollbar-thumb:hover { background: var(--go-green-800); }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
   }
 
   body {
@@ -287,6 +319,24 @@
 
   .font-heading {
     font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .font-serif-go {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .go-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M36 6l30 30-30 30L6 36z' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.2'/%3E%3C/svg%3E");
+  }
+
+  .scrollbar-none { scrollbar-width: none; }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+
+  @media print {
+    nav, footer, .no-print, .go-scroll-assist { display: none !important; }
+    body { background: white; font-size: 12px; }
+    .print-area { box-shadow: none !important; border: none !important; padding: 0 !important; }
+    main { padding-top: 0 !important; }
   }
 
   .font-body {

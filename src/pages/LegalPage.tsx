@@ -6,30 +6,30 @@ const pages = {
   mentions: {
     eyebrow: 'Mentions légales',
     title: 'Informations légales',
-    intro: 'Les informations essentielles concernant le site CampusForma.',
+    intro: 'Les informations essentielles concernant le site GolléO.',
     sections: [
-      ['Éditeur', 'CampusForma édite cette plateforme de formation en ligne. Pour toute demande relative au site, utilisez la page Contact.'],
+      ['Éditeur', 'GolléO édite cette plateforme d’emploi et d’accompagnement entrepreneurial. Pour toute demande relative au site, utilisez la page Contact.'],
       ['Hébergement', 'Le site est déployé sur Vercel. Les services de données et d’authentification sont fournis par Supabase.'],
-      ['Contenus', 'Les textes, éléments graphiques et contenus pédagogiques du site sont protégés. Toute réutilisation nécessite une autorisation préalable.'],
+      ['Contenus', 'Les textes, éléments graphiques et contenus du site sont protégés. Toute réutilisation nécessite une autorisation préalable.'],
     ],
   },
   privacy: {
     eyebrow: 'Confidentialité',
     title: 'Politique de confidentialité',
-    intro: 'Comment les informations transmises à CampusForma sont utilisées.',
+    intro: 'Comment les informations transmises à GolléO sont utilisées.',
     sections: [
-      ['Données collectées', 'Le site enregistre les informations nécessaires à votre compte, vos demandes de contact, vos demandes de bilan ou VAE et vos commandes.'],
-      ['Finalités', 'Ces données servent à fournir le service demandé, assurer le suivi des inscriptions et répondre aux messages.'],
+      ['Données collectées', 'Le site enregistre les informations nécessaires à votre compte, vos demandes de contact, vos résultats de tests et brouillons (stockés uniquement sur votre appareil).'],
+      ['Finalités', 'Ces données servent à fournir le service demandé, répondre aux messages et assurer le fonctionnement du compte.'],
       ['Sécurité et droits', 'L’accès aux données est limité par des règles de sécurité. Vous pouvez demander l’accès, la rectification ou la suppression de vos informations depuis la page Contact.'],
     ],
   },
   terms: {
     eyebrow: 'Conditions d’utilisation',
     title: 'Conditions générales d’utilisation',
-    intro: 'Les règles principales applicables lors de l’utilisation de CampusForma.',
+    intro: 'Les règles principales applicables lors de l’utilisation de GolléO.',
     sections: [
       ['Accès au service', 'Vous vous engagez à transmettre des informations exactes lors de la création d’un compte, d’une demande ou d’une commande.'],
-      ['Formations et commandes', 'Le programme, les prérequis, le prix et les modalités affichés sur chaque formation doivent être consultés avant toute inscription.'],
+      ['Outils et recommandations', 'Les scores, recommandations et business plans générés sont indicatifs. Ils ne constituent ni un conseil financier, juridique ou fiscal, ni une garantie de résultat.'],
       ['Usage responsable', 'Toute tentative de perturbation du service, d’accès non autorisé ou de reproduction abusive des contenus est interdite.'],
     ],
   },

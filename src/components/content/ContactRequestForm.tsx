@@ -35,7 +35,7 @@ export default function ContactRequestForm({ requestType = 'contact' }: { reques
       <div className="rounded-2xl border bg-white p-8 sm:p-12 text-center" style={{ borderColor: 'var(--cf-border-light)' }}>
         <CheckCircle className="mx-auto" size={44} style={{ color: 'var(--cf-green)' }} />
         <h2 className="font-heading text-2xl font-bold mt-5">Votre demande est bien enregistrée</h2>
-        <p className="mt-2" style={{ color: 'var(--cf-gray-medium)' }}>L’équipe CampusForma reviendra vers vous avec une réponse adaptée.</p>
+        <p className="mt-2" style={{ color: 'var(--cf-gray-medium)' }}>L’équipe GolléO reviendra vers vous avec une réponse adaptée.</p>
       </div>
     );
   }
